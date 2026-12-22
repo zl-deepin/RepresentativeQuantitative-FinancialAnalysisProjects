@@ -1,8 +1,8 @@
 # 2026 开源量化交易、金融分析与量化策略高 Star 代表性项目全景调研报告（深度扩充版）
 
 > **调研日期**：2026-12-22
-> **数据来源**：GitHub REST Search API 多轮全网采集 + Google 检索交叉核验
-> **收录规模**：从 300+ 候选仓库中剔除无关/噪音项目，精选 **244 个**（主表 **238 个** + 关联姊妹仓 6 个）覆盖量化全生命周期与相邻金融工程领域的高 Star 及标杆开源项目，按 **14 大专业赛道**系统拆解
+> **数据来源**：GitHub REST Search API 三轮全网采集 + Google 检索交叉核验
+> **收录规模**：从 350+ 候选仓库中剔除无关/噪音项目，精选 **276 个**（主表 **270 个** + 关联姊妹仓 6 个）覆盖量化交易、基本面投研、财报解析、消息舆情情报与金融工程全生命周期的高 Star 及标杆开源项目，按 **16 大专业赛道**系统拆解
 > **阅读提示**：本文所有 Star / Fork / 最近更新日期均为 **2026-12-22 当日实时核验数据**；对于高 Star 但已停更/归档、采用强传染开源协议（AGPL/GPL）或仅适合研究示范的项目，均已明确标注，方便广泛阅读源码与架构选型。
 
 ---
@@ -10,11 +10,11 @@
 ## 目录
 
 - [一、全局概览与核心趋势总结](#一全局概览与核心趋势总结)
-  - [1.1 跨赛道 Top 25 全景速览榜](#11-跨赛道-top-25-全景速览榜)
-  - [1.2 现代开源量化与金融工程全景生态图谱](#12-现代开源量化与金融工程全景生态图谱)
-  - [1.3 2025–2026 开源量化六大结构性趋势](#13-20252026-开源量化六大结构性趋势)
-- [二、14 大专业赛道全景盘点（244 个精选项目）](#二14-大专业赛道全景盘点244-个精选项目)
-  - [赛道 1：AI 量化研究平台、自动因子挖掘、金融强化学习与基础大模型](#赛道-1ai-量化研究平台自动因子挖掘金融强化学习与基础大模型)
+  - [1.1 跨赛道 Top 30 全景速览榜](#11-跨赛道-top-30-全景速览榜)
+  - [1.2 现代开源量化、基本面与舆情情报全景生态图谱](#12-现代开源量化基本面与舆情情报全景生态图谱)
+  - [1.3 2025–2026 开源量化与金融情报七大结构性趋势](#13-20252026-开源量化与金融情报七大结构性趋势)
+- [二、16 大专业赛道全景盘点（276 个精选项目）](#二16-大专业赛道全景盘点276-个精选项目)
+  - [赛道 1：AI 量化研究平台、自动因子挖掘、金融强化学习、记忆架构与基础大模型](#赛道-1ai-量化研究平台自动因子挖掘金融强化学习记忆架构与基础大模型)
   - [赛道 2：LLM 多 Agent 投研决策、自托管 AI 交易工作台与 MCP / Skills 生态](#赛道-2llm-多-agent-投研决策自托管-ai-交易工作台与-mcp--skills-生态)
   - [赛道 3：全功能量化回测与算法交易引擎](#赛道-3全功能量化回测与算法交易引擎)
   - [赛道 4：低延迟交易底层、撮合引擎、限价订单簿与 FIX 协议](#赛道-4低延迟交易底层撮合引擎限价订单簿与-fix-协议)
@@ -23,16 +23,19 @@
   - [赛道 7：多市场数据源、券商执行通道、基本面抓取与交易日历](#赛道-7多市场数据源券商执行通道基本面抓取与交易日历)
   - [赛道 8：金融时序数据库、列式计算与现代数据基础设施](#赛道-8金融时序数据库列式计算与现代数据基础设施)
   - [赛道 9：金融账本、复式记账与个人投资组合业绩核算](#赛道-9金融账本复式记账与个人投资组合业绩核算)
-  - [赛道 10：计量经济学、波动率建模、时序预测、因果推断与特征工程](#赛道-10计量经济学波动率建模时序预测因果推断与特征工程)
+  - [赛道 10：计量经济学、宏观定量建模、波动率、时序预测与因果推断](#赛道-10计量经济学宏观定量建模波动率时序预测与因果推断)
   - [赛道 11：技术指标库、因子评估、经典量化策略与量化数学](#赛道-11技术指标库因子评估经典量化策略与量化数学)
   - [赛道 12：组合优化、风险管理、绩效归因与基本面财务分析](#赛道-12组合优化风险管理绩效归因与基本面财务分析)
-  - [赛道 13：衍生品定价、固定收益与量化金融工程](#赛道-13衍生品定价固定收益与量化金融工程)
-  - [赛道 14：系统化教材代码、经典研究笔记与 Awesome 资源索引](#赛道-14系统化教材代码经典研究笔记与-awesome-资源索引)
+  - [赛道 13：基本面深度投研、股权研究、DCF 估值与财报文档解析（Financial RAG）](#赛道-13基本面深度投研股权研究dcf-估值与财报文档解析financial-rag)
+  - [赛道 14：全球宏观/地缘情报、多平台消息舆情监控与市场情绪分析](#赛道-14全球宏观地缘情报多平台消息舆情监控与市场情绪分析)
+  - [赛道 15：衍生品定价、固定收益与数值金融工程](#赛道-15衍生品定价固定收益与数值金融工程)
+  - [赛道 16：系统化教材代码、经典研究笔记与 Awesome 资源索引](#赛道-16系统化教材代码经典研究笔记与-awesome-资源索引)
 - [三、核心技术栈横向对比矩阵](#三核心技术栈横向对比矩阵)
   - [3.1 主流回测与执行引擎架构权衡矩阵](#31-主流回测与执行引擎架构权衡矩阵)
   - [3.2 新一代 AI 金融/量化项目架构模式对比](#32-新一代-ai-金融量化项目架构模式对比)
   - [3.3 组合优化与风控库选型对比](#33-组合优化与风控库选型对比)
   - [3.4 金融数据存储引擎按量级选型表](#34-金融数据存储引擎按量级选型表)
+  - [3.5 基本面文档分析与消息舆情监控架构对比](#35-基本面文档分析与消息舆情监控架构对比)
 - [四、源码架构精读地图（按设计思想拓宽工程视野）](#四源码架构精读地图按设计思想拓宽工程视野)
 - [五、选型避坑指南与工程红线](#五选型避坑指南与工程红线)
 - [六、面向不同目标的分层学习路线与参考技术栈](#六面向不同目标的分层学习路线与参考技术栈)
@@ -42,47 +45,53 @@
 
 ## 一、全局概览与核心趋势总结
 
-### 1.1 跨赛道 Top 25 全景速览榜
+### 1.1 跨赛道 Top 30 全景速览榜
 
 | 排名 | 项目 | Star | Fork | 主语言 | 协议 | 最近更新 | 所属赛道 | 一句话核心价值 |
 | ---: | --- | ---: | ---: | --- | --- | --- | --- | --- |
 | 1 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 127,031 | 24,232 | TypeScript | Apache-2.0 | 2026-12-15 | AI 多 Agent 投研 | 模拟机构交易室（分析师/多空辩论/风控/交易员）的多 Agent 金融研究框架 |
-| 2 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 78,451 | 60,313 | Python | MIT | 2026-12-21 | AI 投研助手 | 零成本定时运行的多市场股票智能分析、决策看板与多渠道自动推送系统 |
-| 3 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 76,753 | 8,055 | Python | 自定义 | 2026-11-29 | 金融数据终端 | 面向分析师、宽客与 AI Agent 的模块化开源金融数据底座（原 OpenBB-finance） |
-| 4 | [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65,228 | 11,446 | Python | MIT | 2026-12-08 | AI 多 Agent 投研 | 多位投资大师人设 + 估值/情绪/技术 Agent 协同选股与模拟回测教学框架 |
-| 5 | [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | 58,188 | 11,981 | Python | GPL-3.0 | 2026-12-22 | 回测与交易引擎 | 生态最成熟的开源加密策略/回测/超参优化/实盘一体机，内置 FreqAI 自适应 ML |
-| 6 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 51,680 | 9,513 | C++ | Apache-2.0 | 2026-12-22 | 列式分析数据库 | 机构高频与全市场海量 Tick/订单簿分析最常用的分布式列式 OLAP 引擎 |
-| 7 | [microsoft/qlib](https://github.com/microsoft/qlib) | 51,300 | 8,108 | Python | MIT | 2026-12-09 | AI 量化研究平台 | 微软开源的工业级 AI 量化研究平台，覆盖 Alpha 因子、时序建模、组合优化与回测 |
-| 8 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 50,479 | 8,287 | Python | MIT | 2026-04-13 | 金融基础大模型 | 清华开源的金融 K 线基础大模型（120 亿+ 条全球 45 交易所 K 线预训练） |
-| 9 | [vnpy/vnpy](https://github.com/vnpy/vnpy) | 46,833 | 12,671 | Python | MIT | 2026-12-21 | 回测与交易引擎 | 国内最主流的 Python 事件驱动量化交易平台，覆盖 CTA、多因子与国内多柜台实盘 |
-| 10 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | 45,316 | 9,067 | Python/TS | MIT | 2026-12-21 | 数据与交易通道 | 统一封装 100+ 加密货币交易所与预测市场 API 的多语言标准连接库 |
-| 11 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | 44,249 | 4,390 | C++ | MIT | 2026-12-21 | 分析存储引擎 | 进程内列式 SQL 分析引擎，与 Parquet 搭配成为本地量化研究数据底座首选 |
-| 12 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 42,010 | 6,724 | Python | MIT | 2026-12-22 | AI 交易工作台 | 港大出品的 Agent-Native 个人量化交易工作台，融合 MCP、Alpha Zoo 与证据绑定回测 |
-| 13 | [pola-rs/polars](https://github.com/pola-rs/polars) | 40,847 | 3,335 | Rust | MIT | 2026-12-22 | 分析计算引擎 | Rust 编写的多线程列式 DataFrame 引擎，在金融特征工程与因子计算中快速替代 Pandas |
-| 14 | [google-research/timesfm](https://github.com/google-research/timesfm) | 36,600 | 3,634 | Python | Apache-2.0 | 2026-12-17 | 时序基础大模型 | Google 开源的通用时间序列预测基础模型，常用于金融零样本/微调预测基线对照 |
-| 15 | [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | 34,957 | 4,992 | C++ | AGPL-3.0 | 2026-12-17 | 金融终端 | C++20 + Qt6 原生桌面 + 嵌入式 Python/QuantLib 的现代开源金融分析终端 |
-| 16 | [hsliuping/TradingAgents-CN](https://github.com/hsliuping/TradingAgents-CN) | 33,387 | 6,915 | Python | 自定义 | 2026-12-02 | AI 多 Agent 投研 | TradingAgents 中文社区深度增强版，适配 A 股/港股/美股与国产大模型生态 |
-| 17 | [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | 32,540 | 4,521 | Rust | LGPL-3.0 | 2026-12-22 | 回测与交易引擎 | Rust 原生内核 + Python API 的新一代高性能事件驱动量化引擎，严格回测实盘同构 |
-| 18 | [influxdata/influxdb](https://github.com/influxdata/influxdb) | 31,899 | 3,786 | Rust | Apache-2.0 | 2026-12-21 | 时序数据库 | Rust 重写底层存储引擎的经典实时指标与行情时序数据库 |
-| 19 | [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | 31,630 | 4,630 | Markdown | 未声明 | 2026-12-22 | 资源索引 | 量化金融领域最具影响力的跨语言开源库、工具与学习资料总目录 |
-| 20 | [dmlc/xgboost](https://github.com/dmlc/xgboost) | 29,126 | 9,030 | C++ | Apache-2.0 | 2026-12-22 | 表格因子建模 | 横截面多因子排序与金融表格特征预测的工业级梯度提升树核心引擎 |
-| 21 | [virattt/dexter](https://github.com/virattt/dexter) | 28,098 | 3,475 | TypeScript | 未声明 | 2026-09-23 | AI 投研 Agent | 专注于深度公司基本面与财报拆解的自主金融研究 Agent |
-| 22 | [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance) | 26,223 | 3,551 | Python | Apache-2.0 | 2026-12-19 | 行情数据源 | 全球使用最广泛的 Yahoo Finance 免费行情与基础公司信息 Python 接口 |
-| 23 | [taosdata/TDengine](https://github.com/taosdata/TDengine) | 25,228 | 5,013 | C | AGPL-3.0 | 2026-12-22 | 时序数据库 | 超级表模型的高压缩、高吞吐时序数据库，广泛用于海量 Tick/分钟线存储 |
-| 24 | [plotly/dash](https://github.com/plotly/dash) | 24,553 | 2,373 | Python | MIT | 2026-12-21 | 投研看板 | 华尔街投行与对冲基金常用的纯 Python 交互式金融看板应用框架 |
-| 25 | [timescale/timescaledb](https://github.com/timescale/timescaledb) | 23,995 | 1,199 | C | 自定义 | 2026-12-20 | 时序数据库 | 基于 PostgreSQL 的时序数据库扩展，兼顾标准关系 SQL 与时序分区聚合 |
+| 2 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 95,991 | 14,696 | TypeScript | AGPL-3.0 | 2026-12-22 | 全球宏观/地缘情报 | 实时全球地缘政治、宏观突发与金融市场联动情报看板（含 REST API 与 MCP） |
+| 3 | [666ghj/MiroFish](https://github.com/666ghj/MiroFish) | 88,609 | 13,419 | Python | AGPL-3.0 | 2026-10-16 | 群体智能/舆情推演 | 通用多 Agent 群体智能预测与舆情发酵推演引擎 |
+| 4 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 86,633 | 7,712 | Python | MIT | 2026-12-22 | 社媒舆情检索 | 面向 AI Agent 的跨平台社媒（Reddit/X/YouTube）近 30 天舆情深度检索 Skill |
+| 5 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 85,544 | 7,031 | Python | 自定义 | 2026-12-22 | 财报文档解析 | 年报/招股书/券商研报复杂跨页 PDF 表格高保真转 Markdown/JSON 底座 |
+| 6 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 78,495 | 60,319 | Python | MIT | 2026-12-21 | AI 投研助手 | 零成本定时运行的多市场股票智能分析、决策看板与多渠道自动推送系统 |
+| 7 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 76,753 | 8,055 | Python | 自定义 | 2026-11-29 | 金融数据终端 | 面向分析师、宽客与 AI Agent 的模块化开源金融数据底座（原 OpenBB-finance） |
+| 8 | [docling-project/docling](https://github.com/docling-project/docling) | 72,283 | 5,683 | Python | MIT | 2026-12-22 | 财报文档解析 | IBM 开源企业级文档解析引擎（MIT 协议），财务表格结构还原极强 |
+| 9 | [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65,228 | 11,446 | Python | MIT | 2026-12-08 | AI 多 Agent 投研 | 多位投资大师人设 + 估值/情绪/技术 Agent 协同选股与模拟回测教学框架 |
+| 10 | [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | 64,636 | 25,010 | TypeScript | GPL-3.0 | 2026-12-18 | 舆情与热点雷达 | AI 驱动多平台热点/财经资讯/RSS 监控、降噪摘要、MCP 与多渠道推送雷达 |
+| 11 | [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | 58,188 | 11,981 | Python | GPL-3.0 | 2026-12-22 | 回测与交易引擎 | 生态最成熟的开源加密策略/回测/超参优化/实盘一体机，内置 FreqAI 自适应 ML |
+| 12 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 51,680 | 9,513 | C++ | Apache-2.0 | 2026-12-22 | 列式分析数据库 | 机构高频与全市场海量 Tick/订单簿分析最常用的分布式列式 OLAP 引擎 |
+| 13 | [microsoft/qlib](https://github.com/microsoft/qlib) | 51,300 | 8,108 | Python | MIT | 2026-12-09 | AI 量化研究平台 | 微软开源的工业级 AI 量化研究平台，覆盖 Alpha 因子、时序建模、组合优化与回测 |
+| 14 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 50,482 | 8,287 | Python | MIT | 2026-04-13 | 金融基础大模型 | 清华开源的金融 K 线基础大模型（120 亿+ 条全球 45 交易所 K 线预训练） |
+| 15 | [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) | 47,755 | 10,337 | TypeScript | AGPL-3.0 | 2026-12-22 | 信息流路由基建 | 万物皆可 RSS 的开源信息流路由器，统一订阅央行公告、交易所披露与财经媒体 |
+| 16 | [vnpy/vnpy](https://github.com/vnpy/vnpy) | 46,833 | 12,671 | Python | MIT | 2026-12-21 | 回测与交易引擎 | 国内最主流的 Python 事件驱动量化交易平台，覆盖 CTA、多因子与国内多柜台实盘 |
+| 17 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | 45,316 | 9,067 | Python/TS | MIT | 2026-12-21 | 数据与交易通道 | 统一封装 100+ 加密货币交易所与预测市场 API 的多语言标准连接库 |
+| 18 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | 44,249 | 4,390 | C++ | MIT | 2026-12-21 | 分析存储引擎 | 进程内列式 SQL 分析引擎，与 Parquet 搭配成为本地量化研究数据底座首选 |
+| 19 | [666ghj/BettaFish](https://github.com/666ghj/BettaFish) | 42,906 | 7,651 | Python | 未声明 | 2026-12-05 | 多 Agent 舆情分析 | 微舆：不依赖外部框架从零手写的多 Agent 舆情监控、情绪解构与趋势预测系统 |
+| 20 | [anthropics/financial-services](https://github.com/anthropics/financial-services) | 42,152 | 5,929 | Python | Apache-2.0 | 2026-11-30 | 基本面股权投研 | Anthropic 官方金融服务参考工程（投行/股研/PE/财管 Agent 与 `/dcf` `/comps` Skills） |
+| 21 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 42,010 | 6,724 | Python | MIT | 2026-12-22 | AI 交易工作台 | 港大出品的 Agent-Native 个人量化交易工作台，融合 MCP、Alpha Zoo 与证据绑定回测 |
+| 22 | [datalab-to/marker](https://github.com/datalab-to/marker) | 41,311 | 3,007 | Python | Apache-2.0 | 2026-12-17 | 财报文档解析 | 高速高精度 PDF 转 Markdown/JSON 工具，支持复杂财务表格结构还原 |
+| 23 | [pola-rs/polars](https://github.com/pola-rs/polars) | 40,847 | 3,335 | Rust | MIT | 2026-12-22 | 分析计算引擎 | Rust 编写的多线程列式 DataFrame 引擎，在金融特征工程与因子计算中快速替代 Pandas |
+| 24 | [google-research/timesfm](https://github.com/google-research/timesfm) | 36,600 | 3,634 | Python | Apache-2.0 | 2026-12-17 | 时序基础大模型 | Google 开源的通用时间序列预测基础模型，常用于金融零样本/微调预测基线对照 |
+| 25 | [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | 34,957 | 4,992 | C++ | AGPL-3.0 | 2026-12-17 | 金融终端 | C++20 + Qt6 原生桌面 + 嵌入式 Python/QuantLib 的现代开源金融分析终端 |
+| 26 | [hsliuping/TradingAgents-CN](https://github.com/hsliuping/TradingAgents-CN) | 33,387 | 6,915 | Python | 自定义 | 2026-12-02 | AI 多 Agent 投研 | TradingAgents 中文社区深度增强版，适配 A 股/港股/美股与国产大模型生态 |
+| 27 | [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | 32,540 | 4,521 | Rust | LGPL-3.0 | 2026-12-22 | 回测与交易引擎 | Rust 原生内核 + Python API 的新一代高性能事件驱动量化引擎，严格回测实盘同构 |
+| 28 | [influxdata/influxdb](https://github.com/influxdata/influxdb) | 31,899 | 3,786 | Rust | Apache-2.0 | 2026-12-21 | 时序数据库 | Rust 重写底层存储引擎的经典实时指标与行情时序数据库 |
+| 29 | [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | 31,630 | 4,630 | Markdown | 未声明 | 2026-12-22 | 资源索引 | 量化金融领域最具影响力的跨语言开源库、工具与学习资料总目录 |
+| 30 | [dmlc/xgboost](https://github.com/dmlc/xgboost) | 29,126 | 9,030 | C++ | Apache-2.0 | 2026-12-22 | 表格因子建模 | 横截面多因子排序与金融表格特征预测的工业级梯度提升树核心引擎 |
 
-> 紧随其后的核心基石项目：`mementum/backtrader`（23,962 ⭐，停更）、`akfamily/akshare`（23,843 ⭐）、`HKUDS/AI-Trader`（23,698 ⭐）、`QuantConnect/Lean`（23,129 ⭐）、`stefan-jansen/machine-learning-for-trading`（22,649 ⭐）、`Open-Dev-Society/OpenStock`（22,597 ⭐）、`AI4Finance-Foundation/FinGPT`（21,841 ⭐）、`hummingbot/hummingbot`（21,831 ⭐）、`LMAX-Exchange/disruptor`（18,519 ⭐）、`tradingview/lightweight-charts`（18,425 ⭐）、`tigerbeetle/tigerbeetle`（17,648 ⭐）、`questdb/questdb`（17,610 ⭐）、`microsoft/RD-Agent`（15,861 ⭐）。
+> 紧随其后的核心基石项目：`virattt/dexter`（28,098 ⭐）、`ranaroussi/yfinance`（26,223 ⭐）、`taosdata/TDengine`（25,228 ⭐）、`plotly/dash`（24,553 ⭐）、`timescale/timescaledb`（23,995 ⭐）、`mementum/backtrader`（23,962 ⭐，停更）、`akfamily/akshare`（23,843 ⭐）、`HKUDS/AI-Trader`（23,698 ⭐）、`QuantConnect/Lean`（23,128 ⭐）、`newsnext/newsnow`（22,802 ⭐）、`stefan-jansen/machine-learning-for-trading`（22,649 ⭐）、`Open-Dev-Society/OpenStock`（22,597 ⭐）、`AI4Finance-Foundation/FinGPT`（21,841 ⭐）、`hummingbot/hummingbot`（21,836 ⭐）、`LMAX-Exchange/disruptor`（18,519 ⭐）、`tradingview/lightweight-charts`（18,425 ⭐）、`tigerbeetle/tigerbeetle`（17,648 ⭐）、`questdb/questdb`（17,610 ⭐）、`microsoft/RD-Agent`（15,861 ⭐）。
 
 ---
 
-### 1.2 现代开源量化与金融工程全景生态图谱
+### 1.2 现代开源量化、基本面与舆情情报全景生态图谱
 
 ```mermaid
 flowchart TD
-    A["1. 行情与另类数据接入<br/>OpenBB / AKShare / yfinance / CCXT / EdgarTools / 同花顺API / FRED / Databento"] --> B["2. 列式存储与时序数据底座<br/>Parquet + DuckDB / Polars / Arrow / DataFusion / ArcticDB / QuestDB / ClickHouse"]
-    B --> C1["3A. 统计/计量/指标与因子研究<br/>TA-Lib / statsmodels / arch(GARCH) / Nixtla / DoWhy / Alphalens / tsfresh"]
-    B --> C2["3B. AI 研发闭环与金融大模型<br/>Qlib + RD-Agent / AlphaGPT / Kronos / XGBoost / FinRL / TradingAgents + MCP"]
+    A1["1A. 行情与财务结构化接入<br/>OpenBB / AKShare / yfinance / CCXT / EdgarTools / 同花顺API / FRED / Databento"] --> B["2. 列式存储与文档解析底座<br/>Parquet + DuckDB / Polars / Arrow / ArcticDB / QuestDB / ClickHouse / MinerU / Docling"]
+    A2["1B. 新闻、舆情与地缘宏观情报<br/>WorldMonitor / TrendRadar / RSSHub / NewsNow / last30days / FinNLP"] --> B
+    B --> C1["3A. 统计/计量/指标与因子研究<br/>TA-Lib / statsmodels / arch(GARCH) / QuantEcon / DoWhy / Alphalens"]
+    B --> C2["3B. AI 量化闭环、基本面与舆情分析<br/>Qlib + RD-Agent / Kronos / anthropics financial-services / BettaFish / FinMem / sec-insights"]
     C1 --> D1["4A. 向量化/组合/样本外研究<br/>vectorbt / bt / PyBroker(Walk-Forward) / Optuna"]
     C2 --> D1
     D1 --> D2["4B. 组合权重优化与风控<br/>skfolio(Purged CV) / Riskfolio-Lib / PyPortfolioOpt / cvxportfolio"]
@@ -93,39 +102,41 @@ flowchart TD
 
 ---
 
-### 1.3 2025–2026 开源量化六大结构性趋势
+### 1.3 2025–2026 开源量化与金融情报七大结构性趋势
 
 1. **「Rust / C++ / Zig 系统内核 + Python 策略胶水」成为不可逆的架构主流**
    从行情计算（`Polars`、`DataFusion`）、事件驱动引擎（`NautilusTrader`、`hftbacktest`、`akquant`、`hikyuu`、`czsc`）、订单簿/撮合（`OrderBook-rs`、`LiquiBook`、`exchange-core`）到金融账本（`TigerBeetle` Zig），底层全面向零拷贝、无 GC 抖动、内存安全演进，上层保留 Python/TypeScript 研究与交互优势。
 2. **「Parquet + Arrow + DuckDB / Polars / ArcticDB」重塑投研数据栈**
    以 `Apache Arrow` 为内存通用格式、`Parquet` 为落盘格式、`DuckDB` / `Polars` 为进程内计算引擎的零运维架构统治个人与中小团队；海量 Tick 与多版本研究则由 `QuestDB`、`ClickHouse` 与对冲基金 Man Group 开源的 `ArcticDB` 承接。
 3. **金融 AI 清晰分化为四条互补路线**
-   - **多 Agent 投研辩论与研报编排**：`TradingAgents` / `TradingAgents-CN` / `ai-hedge-fund` / `dexter` / `FinRobot`
+   - **多 Agent 投研辩论与研报编排**：`TradingAgents` / `TradingAgents-CN` / `ai-hedge-fund` / `dexter` / `FinRobot` / `anthropics/financial-services`
    - **自动化因子/策略研发闭环**：`microsoft/RD-Agent` + `Qlib` / `AlphaGPT` / `QuantaAlpha` / `QuantMind`
    - **金融专用时序基础大模型**：清华 `Kronos`（50.5k ⭐，120 亿条 K 线预训练），对比通用时序大模型 `TimesFM` / `Chronos`
-   - **AI 交易竞技场与评估基准**：`HKUDS/AI-Trader`（23.7k ⭐）、`nof0`（复刻 Alpha Arena）
+   - **AI 交易竞技场、分层记忆与评测基准**：`HKUDS/AI-Trader`（23.7k ⭐）、`nof0`、`FinMem`（三层衰减记忆）、`PIXIU/FinBen`
 4. **MCP 与 Agent Skills 成为金融工具标准化协议层**
-   上至券商与数据商官方（如 `Hithink-Tech-Org/Financial-API` 同花顺官方 MCP、`longbridge-terminal`、`kraken-cli`），下至开源工具库（`FinanceToolkit`、`Vibe-Trading`、`tradingmcp`、`digital-oracle`、`quantskills`、`UZI-Skill`），都在将确定性的行情、财报、因子、回测接口直接封装为 MCP / Skills 供通用 Agent 调用。
+   上至大模型厂商与券商/数据商官方（`anthropics/financial-services`、`Hithink-Tech-Org/Financial-API` 同花顺官方 MCP、`longbridge-terminal`、`kraken-cli`），下至开源工具与情报平台（`worldmonitor`、`TrendRadar`、`FinanceToolkit`、`Vibe-Trading`、`tradingmcp`、`digital-oracle`），都在将确定性的行情、财报、舆情、估值与回测接口标准化为 MCP / Skills。
 5. **预测市场（Prediction Markets）成为全新开源量化蓝海**
    随着 Polymarket、Kalshi 流动性激增，围绕二元互补套利（YES+NO < $1）、多结果套利、跨平台套利、概率做市与事件驱动回测涌现出完整开源生态（`pmxt`、`prediction-market-analysis`、`prediction-market-backtesting`、`poly-maker`、`CloddsBot`、`Polymarket_data`）。
 6. **金融账本与复式记账思想反哺量化系统设计**
    越来越多自研量化/财富平台开始借鉴 `TigerBeetle`（确定性仿真测试与严格账本不变式）、`Beancount`（纯文本多币种成本核算）、`Formance Ledger`（可编程资金流 DSL）和 `Portfolio Performance`（精确 TWR/IRR 归因），从源头消灭回测/实盘中的资金对账偏差。
+7. **基本面「高保真文档解析 + 确定性估值」与舆情「三级漏斗 + 群体推演」架构成型**
+   在基本面领域，`MinerU`/`Docling`/`Marker` 解决了年报/研报 PDF 跨页表格解析难题，再配合 `sec-insights` 的混合检索页码溯源与 `anthropics/financial-services` + `FinanceToolkit` 的确定性估值模板；在消息舆情领域，则演进为「`RSSHub`/`worldmonitor`/`TrendRadar` 采集路由 → `vaderSentiment`/`FinBERT` 低成本粗筛 → `BettaFish`/`MiroFish` 多 Agent 深度解构与推演」的分层情报架构。
 
 ---
 
-## 二、14 大专业赛道全景盘点（244 个精选项目）
+## 二、16 大专业赛道全景盘点（276 个精选项目）
 
-### 赛道 1：AI 量化研究平台、自动因子挖掘、金融强化学习与基础大模型
+### 赛道 1：AI 量化研究平台、自动因子挖掘、金融强化学习、记忆架构与基础大模型
 
-本赛道聚焦**工业级 ML/DL/RL 量化研究基础设施、自动化因子演化闭环及金融专用/通用时序基础大模型**（共 18 个）。
+本赛道聚焦**工业级 ML/DL/RL 量化研究基础设施、自动化因子演化闭环、金融 Agent 分层记忆、金融大模型评测基准及金融专用/通用时序基础大模型**（共 22 个）。
 
 | 项目 | Star | Fork | 语言 | 协议 | 最近更新 | 定位与核心值得参考点 |
 | --- | ---: | ---: | --- | --- | --- | --- |
 | [microsoft/qlib](https://github.com/microsoft/qlib) | 51,300 | 8,108 | Python | MIT | 2026-12-09 | **AI 量化研究工业标杆**。二进制高效缓存、表达式因子引擎（Alpha158/360）、滚动训练、LightGBM/深度时序模型、组合优化与嵌套执行回测全栈闭环。 |
-| [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 50,479 | 8,287 | Python | MIT | 2026-04-13 | **金融 K 线基础大模型**（清华）。45 家全球交易所 120 亿+ 条 K 线预训练，层级 VQ Tokenizer + Decoder-only Transformer，可零样本预测或抽表征接入 Qlib。 |
+| [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 50,482 | 8,287 | Python | MIT | 2026-04-13 | **金融 K 线基础大模型**（清华）。45 家全球交易所 120 亿+ 条 K 线预训练，层级 VQ Tokenizer + Decoder-only Transformer，可零样本预测或抽表征接入 Qlib。 |
 | [google-research/timesfm](https://github.com/google-research/timesfm) | 36,600 | 3,634 | Python | Apache-2.0 | 2026-12-17 | Google 通用时间序列基础模型，常作为金融波动率/收益率零样本预测与微调基线。 |
-| [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) | 21,841 | 3,090 | Python/NB | MIT | 2026-12-15 | 开源金融大语言模型生态，提供金融语料清洗、LoRA 微调、情感分析与研报评测基准。 |
-| [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundation/FinRL) | 17,370 | 3,697 | Python/NB | MIT | 2026-12-15 | 金融深度强化学习（DRL）开山框架，提供 Gym 交易环境及 PPO/A2C/DDPG/SAC/TD3 实现。 |
+| [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) | 21,843 | 3,090 | Python/NB | MIT | 2026-12-15 | 开源金融大语言模型生态，提供金融语料清洗、LoRA 微调、情感分析与研报评测基准。 |
+| [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundation/FinRL) | 17,369 | 3,698 | Python/NB | MIT | 2026-12-15 | 金融深度强化学习（DRL）开山框架，提供 Gym 交易环境及 PPO/A2C/DDPG/SAC/TD3 实现。 |
 | [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) | 15,861 | 2,162 | Python | MIT | 2026-12-10 | **自动化量化 R&D 闭环标杆**。`RD-Agent(Q)` 以「文献/假设生成 → 代码实现 → Qlib 回测反馈 → 迭代演化」闭环自动挖掘因子与模型。 |
 | [tensortrade-org/tensortrade](https://github.com/tensortrade-org/tensortrade) | 7,376 | 1,353 | Python | Apache-2.0 | 2026-02-19 | 高度模块化的强化学习交易框架，清晰抽象了特征管线（Stream）、动作空间、奖励方案与组合账本。 |
 | [amazon-science/chronos-forecasting](https://github.com/amazon-science/chronos-forecasting) | 6,607 | 814 | Python | Apache-2.0 | 2026-12-21 | Amazon 开源概率型时序基础模型，直接输出分位数预测分布，适合风险区间与尾部波动率建模。 |
@@ -137,8 +148,12 @@ flowchart TD
 | [ProsusAI/finBERT](https://github.com/ProsusAI/finBERT) | 2,312 | 551 | Python/NB | Apache-2.0 | 2026-10-12 | 金融新闻/公告情感分类轻量 BERT 标杆，低成本大批量构造每日情绪因子的经典方案。 |
 | [AI4Finance-Foundation/FinRL-Meta](https://github.com/AI4Finance-Foundation/FinRL-Meta) | 1,976 | 757 | Python | MIT | 2026-12-08 | FinRL 配套的多市场动态数据集与高保真市场仿真环境库（含订单簿与多资产场景）。 |
 | [QuantaAlpha/QuantaAlpha](https://github.com/QuantaAlpha/QuantaAlpha) | 1,736 | 327 | Python | 未声明 | 2026-06-29 | 融合 LLM 语义推理与进化搜索算法（Evolutionary Search）的自动化量化因子发现框架。 |
+| [Duxiaoman-DI/XuanYuan](https://github.com/Duxiaoman-DI/XuanYuan) | 1,325 | 120 | Python | 未声明 | 2025-01-07 | 轩辕：度小满开源的中文金融对话大模型，覆盖中文财报理解、金融合规与投研问答场景。 |
 | [FinHackCN/finhack](https://github.com/FinHackCN/finhack) | 1,282 | 234 | Python | GPL-3.0 | 2026-12-21 | 中文可扩展 AI 量化框架，串联数据采集、因子计算/挖掘/分析、ML 训练、回测与实盘全流程。 |
 | [jankrepl/deepdow](https://github.com/jankrepl/deepdow) | 1,207 | 172 | Python | Apache-2.0 | 2024-01-24 | PyTorch + 可微凸优化层（`cvxpylayers`）端到端深度学习组合优化，直接以夏普/回撤为损失函数反向传播。 |
+| [pipiku915/FinMem-LLM-StockTrading](https://github.com/pipiku915/FinMem-LLM-StockTrading) | 977 | 193 | Python | MIT | 2024-08-18 | **金融 Agent 分层记忆架构代表作**：将日内快讯（快衰减）、季度财报（中周期）与长期复盘反思（慢衰减）拆成三层衰减记忆，防止 Agent 被短期噪音带偏。 |
+| [The-FinAI/PIXIU](https://github.com/The-FinAI/PIXIU) | 899 | 127 | Python/NB | MIT | 2026-10-08 | **开源金融大模型评测基准 FinMA / FinBen**：系统评测模型在情感分类、新闻事件抽取、财报 QA、股价方向与基本面推理上的真实表现。 |
+| [FudanDISC/DISC-FinLLM](https://github.com/FudanDISC/DISC-FinLLM) | 898 | 96 | Python | Apache-2.0 | 2023-11-01 | 复旦开源中文金融大语言模型，提供多任务金融指令微调数据集与研报问答参考。 |
 
 ---
 
@@ -149,20 +164,20 @@ flowchart TD
 | 项目 | Star | Fork | 语言 | 协议 | 最近更新 | 定位与核心值得参考点 |
 | --- | ---: | ---: | --- | --- | --- | --- |
 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 127,031 | 24,232 | TypeScript | Apache-2.0 | 2026-12-15 | **全球 Star 最高金融多 Agent 框架**。模拟机构交易室：基本面/技术/新闻/情绪分析师 → 多空对抗辩论 → 交易员与风控经理裁决。 |
-| [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 78,451 | 60,313 | Python | MIT | 2026-12-21 | 现象级个人投研助手（超 6 万 Fork）。多源行情+筹码+新闻聚合、结构化打分看板，支持 GitHub Actions 零服务器成本定时运行与多渠道推送。 |
+| [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 78,495 | 60,319 | Python | MIT | 2026-12-21 | 现象级个人投研助手（超 6 万 Fork）。多源行情+筹码+新闻聚合、结构化打分看板，支持 GitHub Actions 零服务器成本定时运行与多渠道推送。 |
 | [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65,228 | 11,446 | Python | MIT | 2026-12-08 | 模拟巴菲特/格雷厄姆/木头姐/德鲁肯米勒等多大师视角的教学向 AI 对冲基金，含模拟回测回放。 |
 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 42,010 | 6,724 | Python | MIT | 2026-12-22 | **Agent-Native 个人交易工作台标杆**。FastAPI + React + MCP + Alpha Zoo，首创 **Evidence-State Binding** 强绑定数据快照、参数与回测证据链防漂移。 |
 | [hsliuping/TradingAgents-CN](https://github.com/hsliuping/TradingAgents-CN) | 33,387 | 6,915 | Python | 自定义 | 2026-12-02 | TradingAgents 中文深度增强版，深度适配 A 股/港股/美股数据接口、国产大模型（DeepSeek/Qwen 等）与中文 Web 投研界面。 |
-| [virattt/dexter](https://github.com/virattt/dexter) | 28,098 | 3,475 | TypeScript | 未声明 | 2026-09-23 | 专注深度公司基本面拆解的自主财务研究 Agent，擅长多步任务规划、财报拉取与自我交叉校验。 |
+| [virattt/dexter](https://github.com/virattt/dexter) | 28,099 | 3,474 | TypeScript | 未声明 | 2026-09-23 | 专注深度公司基本面拆解的自主财务研究 Agent，擅长多步任务规划、财报拉取与自我交叉校验。 |
 | [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) | 23,698 | 3,546 | Python | 未声明 | 2026-12-20 | 港大推出的 100% 全自动 Agent-Native 交易基准与实证平台，适合研究纯 Agent 交易决策的严谨评测方法。 |
 | [UFund-Me/Qbot](https://github.com/UFund-Me/Qbot) | 18,950 | 2,635 | Python/NB | MIT | 2026-03-11 | 本地部署 AI 自动量化投研平台，覆盖多因子、ML/DL 策略、可视化界面与多数据源整合。 |
-| [xbtlin/ai-berkshire](https://github.com/xbtlin/ai-berkshire) | 17,532 | 2,533 | HTML/MD | MIT | 2026-12-21 | 面向 Claude Code / Codex 的价值投资多 Agent 尽调框架（巴菲特、芒格、段永平、李录四大师方法论并行研究）。 |
+| [xbtlin/ai-berkshire](https://github.com/xbtlin/ai-berkshire) | 17,535 | 2,533 | HTML/MD | MIT | 2026-12-21 | 面向 Claude Code / Codex 的价值投资多 Agent 尽调框架（巴菲特、芒格、段永平、李录四大师方法论并行研究）。 |
 | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14,609 | 2,978 | Python | Apache-2.0 | 2026-12-21 | **偏生产架构的自托管 Agentic Trading OS**。PG（租约/Fencing Token）+ Kafka + Redis + 多隔离 Worker 微服务，兼顾 AI 研究与实盘并发安全。 |
 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13,464 | 3,094 | Go | AGPL-3.0 | 2026-12-18 | Go 编写的跨市场（美股、商品、外汇、加密）AI 交易终端助手。 |
 | [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) | 12,942 | 3,156 | Python | MIT | 2026-10-20 | 11 套面向 Claude 的日内交易分析 Skills（图表扫描、新闻追踪、入场/离场复盘）。 |
 | [ValueCell-ai/valuecell](https://github.com/ValueCell-ai/valuecell) | 11,080 | 1,800 | Python | Apache-2.0 | 2026-03-09 | 社区驱动的金融多 Agent 应用平台，提供插件化的投研与研报工作流编排。 |
-| [shy3130/tick-stock-panel](https://github.com/shy3130/tick-stock-panel) | 9,279 | 2,283 | Python | MIT | 2026-12-21 | 自托管、零运维的 A 股插件化「自建策略 + 监控 + 回测 + LLM 策略定制与复盘」工作台。 |
-| [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | 8,633 | 1,462 | Python | Apache-2.0 | 2026-12-15 | 专注自动化股权研究、年报解析与专业机构级投研备忘录生成的多模态 AI Agent 平台。 |
+| [shy3130/tick-stock-panel](https://github.com/shy3130/tick-stock-panel) | 9,283 | 2,282 | Python | MIT | 2026-12-21 | 自托管、零运维的 A 股插件化「自建策略 + 监控 + 回测 + LLM 策略定制与复盘」工作台。 |
+| [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | 8,635 | 1,463 | Python | Apache-2.0 | 2026-12-15 | 专注自动化股权研究、年报解析与专业机构级投研备忘录生成的多模态 AI Agent 平台。 |
 | [ArvinLovegood/go-stock](https://github.com/ArvinLovegood/go-stock) | 8,467 | 1,476 | Go | GPL-3.0 | 2026-12-22 | Go 桌面端 LLM 股票智能分析工作台：覆盖 A/港/美/ETF/合约 K 线、15 路买卖点预警、本地 RAG 知识库与提示词回测。 |
 | [wbh604/UZI-Skill](https://github.com/wbh604/UZI-Skill) | 7,861 | 1,093 | Python | MIT | 2026-12-21 | 面向 AI Agent 的游资与机构投研 Skills 集合（22 维数据 × 180 条量化规则 × 17 种机构分析法，覆盖 A/港/美股）。 |
 | [The-Swarm-Corporation/AutoHedge](https://github.com/The-Swarm-Corporation/AutoHedge) | 6,825 | 991 | Python | MIT | 2026-05-11 | 基于 Swarm 多智能体架构构建的自动化对冲基金原型（总监/量化/风控/执行协同）。 |
@@ -193,7 +208,7 @@ flowchart TD
 | [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | 32,540 | 4,521 | Rust/Python | LGPL-3.0 | 2026-12-22 | **新一代高性能事件驱动标杆**。Rust 原生内核 + Python API，纳秒精度，严格保证**回测/沙箱/实盘 100% 同一套代码**，支持加密/外汇/股票/期货。 |
 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | 23,128 | 5,552 | C#/Python | Apache-2.0 | 2026-12-22 | **机构级开源多资产引擎**。点时数据、复杂公司行为（分红/拆股/退市/并购）、期权链撮合、保证金与滑点模型、四段式算法框架均为教科书级。 |
 | [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | 21,836 | 5,238 | Python/Cython | Apache-2.0 | 2026-12-17 | **做市与跨所套利标杆**。支持数十家 CEX/DEX，重点学习盘口挂单做市（Avellaneda-Stoikov）、库存偏移风控与异步撤改单管理。 |
-| [StockSharp/StockSharp](https://github.com/StockSharp/StockSharp) | 11,294 | 2,345 | C# | 自定义 | 2026-12-19 | .NET 生态跨市场算法交易平台，含图形化策略搭建器与海量海外/俄/欧券商连接器。 |
+| [StockSharp/StockSharp](https://github.com/StockSharp/StockSharp) | 11,294 | 2,346 | C# | 自定义 | 2026-12-19 | .NET 生态跨市场算法交易平台，含图形化策略搭建器与海量海外/俄/欧券商连接器。 |
 | [ricequant/rqalpha](https://github.com/ricequant/rqalpha) | 6,942 | 1,807 | Python | 自定义 | 2026-12-22 | 米筐开源的可扩展多资产回测与实盘框架，其 **Mod 插件化扩展机制** 非常值得做插件平台时精读。 |
 | [wondertrader/wondertrader](https://github.com/wondertrader/wondertrader) | 6,487 | 1,204 | C++ | MIT | 2026-09-01 | 全自研 C++ 高性能研发交易一站式框架（支持 Python 封装），面向低延迟 CTA、HFT 与组合风控。 |
 | [nkaz001/hftbacktest](https://github.com/nkaz001/hftbacktest) | 5,262 | 1,001 | Rust/Python | MIT | 2025-12-23 | **高频做市回测必看**。基于全量 Tick/L2 订单簿，精确建模限价单队列排队位置与网络/撮合双边延迟。 |
@@ -296,9 +311,9 @@ flowchart TD
 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 76,753 | 8,055 | Python | 自定义 | 2026-11-29 | **开源投研终端与统一数据平台天花板**。最值得精读其 **Provider 扩展架构**（标准化 Query/Data 模型 + 数十数据源插件热插拔 + REST/Workspace/AI Agent 输出）。 |
 | [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | 34,957 | 4,992 | C++/Python | AGPL-3.0 | 2026-12-17 | 类 Bloomberg 现代开源金融终端：**C++20 + Qt6** 原生桌面渲染 + 内嵌 Python 3.11 + QuantLib + 多源数据连接器与 BYOK AI。*注意 AGPL-3.0 协议。* |
 | [plotly/dash](https://github.com/plotly/dash) | 24,553 | 2,373 | Python | MIT | 2026-12-21 | 投行与量化团队广泛使用的纯 Python 交互式金融数据应用与回测看板框架。 |
-| [Open-Dev-Society/OpenStock](https://github.com/Open-Dev-Society/OpenStock) | 22,597 | 2,811 | TypeScript | AGPL-3.0 | 2026-12-20 | 现代全栈 TypeScript 开源行情追踪与市场分析 Web 平台，商业行情站开源平替。 |
-| [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) | 18,425 | 2,821 | TypeScript | Apache-2.0 | 2026-12-18 | **Web 端金融图表库绝对标准**（TradingView 官方）。HTML5 Canvas 渲染，~45KB gzip，流畅绘制 K 线、净值、回撤、多图层指标与买卖标记。 |
-| [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) | 9,890 | 1,477 | TypeScript | AGPL-3.0 | 2026-12-21 | 开源个人财富与组合管理平台（Angular + **NestJS** + Prisma），在多币种资产核算与 NestJS 服务端架构方面极佳。 |
+| [Open-Dev-Society/OpenStock](https://github.com/Open-Dev-Society/OpenStock) | 22,598 | 2,812 | TypeScript | AGPL-3.0 | 2026-12-20 | 现代全栈 TypeScript 开源行情追踪与市场分析 Web 平台，商业行情站开源平替。 |
+| [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) | 18,431 | 2,821 | TypeScript | Apache-2.0 | 2026-12-18 | **Web 端金融图表库绝对标准**（TradingView 官方）。HTML5 Canvas 渲染，~45KB gzip，流畅绘制 K 线、净值、回撤、多图层指标与买卖标记。 |
+| [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) | 9,889 | 1,478 | TypeScript | AGPL-3.0 | 2026-12-21 | 开源个人财富与组合管理平台（Angular + **NestJS** + Prisma），在多币种资产核算与 NestJS 服务端架构方面极佳。 |
 | [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6,291 | 347 | Go | GPL-3.0 | 2026-06-28 | 高颜值 Go 命令行实时股票/加密/衍生品行情与持仓盯盘终端。 |
 | [matplotlib/mplfinance](https://github.com/matplotlib/mplfinance) | 4,487 | 682 | Python | BSD-like | 2024-08-08 | Matplotlib 官方金融 K 线与成交量静态出图库，适合自动化研报 PDF/图片生成。 |
 | [tvjsx/trading-vue-js](https://github.com/tvjsx/trading-vue-js) | 2,308 | 668 | JavaScript | MIT | 2024-06-24 | 面向交易员的可高度自定义 Vue K 线图表库，支持在 K 线上叠加任意自定义覆盖层。 |
@@ -315,13 +330,13 @@ flowchart TD
 | 项目 | Star | Fork | 语言 | 协议 | 最近更新 | 定位与核心值得参考点 |
 | --- | ---: | ---: | --- | --- | --- | --- |
 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | 45,316 | 9,067 | Python/TS | MIT | 2026-12-21 | 统一封装 100+ 加密交易所与预测市场行情/交易 API，多通道适配器的教科书级设计。 |
-| [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance) | 26,223 | 3,551 | Python | Apache-2.0 | 2026-12-19 | 全球最常用免费美股/全球行情、分红拆股与基础财报抓取库（注意海外网络与限流）。 |
-| [akfamily/akshare](https://github.com/akfamily/akshare) | 23,843 | 3,630 | Python | MIT | 2026-12-21 | 中文社区最全开源财经数据接口库，覆盖 A/港/美股、期货、期权、基金、债券、宏观与另类数据。 |
+| [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance) | 26,225 | 3,551 | Python | Apache-2.0 | 2026-12-19 | 全球最常用免费美股/全球行情、分红拆股与基础财报抓取库（注意海外网络与限流）。 |
+| [akfamily/akshare](https://github.com/akfamily/akshare) | 23,845 | 3,630 | Python | MIT | 2026-12-21 | 中文社区最全开源财经数据接口库，覆盖 A/港/美股、期货、期权、基金、债券、宏观与另类数据。 |
 | [waditu/tushare](https://github.com/waditu/tushare) | 15,528 | 4,418 | Python | BSD-3-Clause | 2024-03-13 | 老牌 A 股数据工具库（主力已迁至积分/Token 制的 Tushare Pro），数据规整度高。 |
-| [simonlin1212/a-stock-data](https://github.com/simonlin1212/a-stock-data) | 12,654 | 2,263 | Python | Apache-2.0 | 2026-12-18 | A 股全栈多源聚合包（16 层、106 端点、37 个数据源），涵盖逐笔、资金面、打板、可转债、公告与宏观，可学多源容错降级。 |
+| [simonlin1212/a-stock-data](https://github.com/simonlin1212/a-stock-data) | 12,657 | 2,263 | Python | Apache-2.0 | 2026-12-18 | A 股全栈多源聚合包（16 层、106 端点、37 个数据源），涵盖逐笔、资金面、打板、可转债、公告与宏观，可学多源容错降级。 |
 | [shidenggui/easytrader](https://github.com/shidenggui/easytrader) | 10,294 | 3,070 | Python | 未声明 | 2026-10-16 | 国内个人实盘常用封装，支持同花顺客户端 / MiniQMT / 雪球组合跟踪与自动下单。 |
-| [JerBouma/FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) | 9,754 | 1,019 | Python | MIT | 2026-12-22 | 全球 30 万+ 股票、ETF、基金、指数、货币与加密标的的结构化元数据检索库（国家/行业/分类）。 |
-| [Hithink-Tech-Org/Financial-API](https://github.com/Hithink-Tech-Org/Financial-API) | 7,371 | 694 | Python/API | MIT | 2026-12-18 | **同花顺官方 A 股金融数据服务**，提供实时/历史行情、财报、指数、板块与涨停数据，原生支持 API、**MCP**、CLI 与 Python。 |
+| [JerBouma/FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) | 9,755 | 1,019 | Python | MIT | 2026-12-22 | 全球 30 万+ 股票、ETF、基金、指数、货币与加密标的的结构化元数据检索库（国家/行业/分类）。 |
+| [Hithink-Tech-Org/Financial-API](https://github.com/Hithink-Tech-Org/Financial-API) | 7,373 | 694 | Python/API | MIT | 2026-12-18 | **同花顺官方 A 股金融数据服务**，提供实时/历史行情、财报、指数、板块与涨停数据，原生支持 API、**MCP**、CLI 与 Python。 |
 | [sammchardy/python-binance](https://github.com/sammchardy/python-binance) | 7,233 | 2,265 | Python | MIT | 2026-12-10 | 币安社区最流行的异步/同步全功能 Python 交易与 WebSocket 行情库。 |
 | [Mathieu2301/TickWire](https://github.com/Mathieu2301/TickWire) | 6,197 | 1,079 | TypeScript | ISC | 2026-12-05 | TypeScript 生态开源行情接入、本地技术指标与回测工具包。 |
 | [1nchaos/adata](https://github.com/1nchaos/adata) | 5,513 | 723 | Python | Apache-2.0 | 2026-10-31 | 专注个人量化的纯净免费开源 A 股多源聚合数据库，设计强调稳定与无冗余依赖。 |
@@ -373,7 +388,7 @@ flowchart TD
 
 | 项目 | Star | Fork | 语言 | 协议 | 最近更新 | 定位与核心值得参考点 |
 | --- | ---: | ---: | --- | --- | --- | --- |
-| [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) | 17,648 | 964 | Zig | Apache-2.0 | 2026-12-21 | **金融工程架构必读神作**。专为极端可靠性与高并发设计的分布式复式记账账本数据库；其**确定性仿真测试（VOPR）**与存储引擎级双录不变式极具工程震撼力。 |
+| [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) | 17,649 | 964 | Zig | Apache-2.0 | 2026-12-21 | **金融工程架构必读神作**。专为极端可靠性与高并发设计的分布式复式记账账本数据库；其**确定性仿真测试（VOPR）**与存储引擎级双录不变式极具工程震撼力。 |
 | [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) | 10,048 | 909 | Rust | AGPL-3.0 | 2026-12-22 | Rust + 本地优先的现代个人投资组合、净值与资产配置桌面应用，UI 与本地数据隔离设计俱佳。 |
 | [beancount/beancount](https://github.com/beancount/beancount) | 6,329 | 506 | Python | GPL-2.0 | 2026-12-20 | **纯文本复式记账鼻祖**。将一切资产交易、持仓批次（Lot）、多币种换算与成本基数（Cost Basis）用声明式文本+严格不变式校验表达，读懂它就能彻底理清金融账本建模。 |
 | [portfolio-performance/portfolio](https://github.com/portfolio-performance/portfolio) | 4,219 | 869 | Java | EPL-1.0 | 2026-12-22 | **组合真实收益核算标杆**。精确计算带出入金干扰的时间加权收益率（TTWROR）、内部收益率（IRR）、股息再投资、税费拖累与基准对比。 |
@@ -384,9 +399,9 @@ flowchart TD
 
 ---
 
-### 赛道 10：计量经济学、波动率建模、时序预测、因果推断与特征工程
+### 赛道 10：计量经济学、宏观定量建模、波动率、时序预测与因果推断
 
-策略研发的真正护城河往往在统计严谨度而非模型花哨度。这 **13 个高 Star 统计与时序库** 是宽客日常研发的数学武器库。
+策略研发的真正护城河往往在统计严谨度而非模型花哨度。这 **16 个高 Star 统计、计量与宏观定量库** 是宽客日常研发的数学武器库。
 
 | 项目 | Star | Fork | 语言 | 协议 | 最近更新 | 定位与核心值得参考点 |
 | --- | ---: | ---: | --- | --- | --- | --- |
@@ -402,7 +417,10 @@ flowchart TD
 | [Nixtla/statsforecast](https://github.com/Nixtla/statsforecast) | 5,037 | 469 | Python | Apache-2.0 | 2026-12-22 | Numba 极速统计与计量预测引擎（AutoARIMA/ETS/GARCH 级联），可并发跑数万条资产序列。 |
 | [py-why/EconML](https://github.com/py-why/EconML) | 4,888 | 848 | Python | MIT | 2026-12-21 | 微软研究院计量经济学与机器学习结合库（Double ML、因果森林），适合估计异质事件/宏观政策对不同板块的真实冲击效应。 |
 | [Nixtla/neuralforecast](https://github.com/Nixtla/neuralforecast) | 4,360 | 560 | Python | Apache-2.0 | 2026-12-21 | 集成 PatchTST、N-HiTS、iTransformer、TFT 等 30+ 现代深度学习时序预测模型的生产级封装（同家族还有 [Nixtla/mlforecast](https://github.com/Nixtla/mlforecast) 1,323 ⭐）。 |
+| [QuantEcon/QuantEcon.py](https://github.com/QuantEcon/QuantEcon.py) | 2,449 | 2,291 | Python | MIT | 2026-12-21 | **诺贝尔经济学奖得主 Thomas Sargent 联合发起的宏观定量经济学开源库**（近 1:1 高 Fork 比），覆盖动态规划、马尔可夫状态转移与宏观资产定价均衡建模。 |
 | [bashtage/arch](https://github.com/bashtage/arch) | 1,730 | 351 | Python | NCSA | 2026-12-14 | **金融波动率建模与防数据窥探必装库**！完整实现 GARCH / EGARCH / GJR-GARCH、协整检验、Stationary Bootstrap 以及 **White 现实检验 / Hansen SPA 检验**（评估多策略筛选是否真有 Alpha）。 |
+| [tgherzog/wbgapi](https://github.com/tgherzog/wbgapi) | 181 | 39 | Python | MIT | 2026-02-27 | 世界银行（World Bank）全球宏观经济数据库 Python 官方风格封装，轻松批量拉取跨国 GDP、通胀、贸易与人口周期数据。 |
+| [khaeru/sdmx](https://github.com/khaeru/sdmx) | 50 | 26 | Python | Apache-2.0 | 2026-10-18 | 国际宏观统计数据交换标准 **SDMX** Python 客户端，一套接口直连 IMF、OECD、欧洲央行（ECB）、国际清算银行（BIS）等官方数据源。 |
 
 ---
 
@@ -440,7 +458,7 @@ flowchart TD
 | [ranaroussi/quantstats](https://github.com/ranaroussi/quantstats) | 8,092 | 1,355 | Python | Apache-2.0 | 2026-11-02 | **策略绩效评估与 Tearsheet 报告现代首选**。CAGR、Sharpe/Sortino/Calmar、最大回撤、月度热力图与基准对比一键输出（替代停更的 `pyfolio`）。 |
 | [quantopian/pyfolio](https://github.com/quantopian/pyfolio) | 6,454 | 1,897 | Python/NB | Apache-2.0 | 2023-12-23 | Quantopian 经典组合风险与贝叶斯样本外归因库（原仓停更，可学指标体系或用 `quantstats`/`pyfolio-reloaded`）。 |
 | [PyPortfolio/PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt) | 6,249 | 1,216 | Python | MIT | 2026-07-07 | Python 最经典易用的组合优化库：均值-方差有效前沿、Black-Litterman 观点融合、层次风险平价（HRP）、协方差收缩与离散股数取整。 |
-| [JerBouma/FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | 5,653 | 669 | Python | MIT | 2026-12-22 | **透明基本面与金融分析全能库**。内置 1,400+ 公式完全可审计的财务比率、估值模型、风险/绩效与宏观指标，并**原生提供 MCP Server**。 |
+| [JerBouma/FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | 5,654 | 669 | Python | MIT | 2026-12-22 | **透明基本面与金融分析全能库**。内置 1,400+ 公式完全可审计的财务比率、估值模型、风险/绩效与宏观指标，并**原生提供 MCP Server**。 |
 | [dcajasn/Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) | 4,684 | 753 | Python/C++ | BSD-3-Clause | 2026-11-04 | **高阶风险优化与学术深度最强**。基于 CVXPY 支持 24 种风险度量（CVaR/EVaR/CDaR/UCI）、HRP/HERC/NCO、凯利增长、熵池化与稳健优化。 |
 | [skfolio/skfolio](https://github.com/skfolio/skfolio) | 2,804 | 349 | Python | BSD-3-Clause | 2026-12-18 | **最契合现代 ML 流水线的组合优化库**。完全遵循 scikit-learn `fit/predict/Pipeline` API，并原生内置 **Combinatorial Purged Cross-Validation (CPCV)** 防泄露交叉验证。 |
 | [pmorissette/ffn](https://github.com/pmorissette/ffn) | 2,707 | 402 | Python | MIT | 2026-12-17 | `bt` 回测引擎底层金融函数库，提供极其干净的净值、回撤、相关性与绩效汇总计算原语。 |
@@ -450,13 +468,56 @@ flowchart TD
 
 ---
 
-### 赛道 13：衍生品定价、固定收益与量化金融工程
+### 赛道 13：基本面深度投研、股权研究、DCF 估值与财报文档解析（Financial RAG）
 
-聚焦期权定价、隐含波动率曲面、利率曲线构建、自动微分（AD）与 GPU/Rust 高性能数值模拟（共 7 个）。
+跳出量价因子，真正做公司基本面研究面临三大工程难题：**复杂年报/券商 PDF 跨页表格高保真解析**、**确定性财务比率/DCF/可比估值计算**、以及**页码级原文溯源与人工签核边界**（共 12 个；另可联动查阅前文已收录的 `JerBouma/FinanceToolkit`、`dgunning/edgartools`、`virattt/dexter`、`xbtlin/ai-berkshire` 与 `AI4Finance-Foundation/FinRobot`）。
+
+| 项目 | Star | Fork | 语言 | 协议 | 最近更新 | 定位与核心值得参考点 |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 85,544 | 7,031 | Python | 自定义 | 2026-12-22 | **中文/中英混合年报、招股书与券商研报 PDF 解析神器**。把复杂双栏排版、跨页合并单元格财务报表与数学公式高保真转为 Markdown/JSON，是基本面 Financial RAG 的头号基建。 |
+| [docling-project/docling](https://github.com/docling-project/docling) | 72,283 | 5,683 | Python | MIT | 2026-12-22 | IBM 开源企业级文档解析引擎（MIT 协议商业极友好），对复杂财务表格行列结构还原极准，无缝对接混合检索与 RAG 管线。 |
+| [anthropics/financial-services](https://github.com/anthropics/financial-services) | 42,152 | 5,929 | Python | Apache-2.0 | 2026-11-30 | **Anthropic 官方金融服务参考工程**。涵盖投行、股权研究、PE 与财富管理四大垂直领域的标准 Agent、Skills 与连接器（内置 `/comps` 可比估值、`/dcf` 现金流折现、`/earnings` 财报拆解、Pitch Agent、Market Researcher 等）；其 **「草稿供专业人士签核、不越权执行交易」** 的安全边界设计堪称标杆。 |
+| [datalab-to/marker](https://github.com/datalab-to/marker) | 41,311 | 3,007 | Python | Apache-2.0 | 2026-12-17 | 高速高精度 PDF→Markdown/JSON 解析引擎，支持可选 LLM 辅助修复复杂财报跨页表格错位。 |
+| [RomelTorres/alpha_vantage](https://github.com/RomelTorres/alpha_vantage) | 4,950 | 787 | Python | MIT | 2026-07-26 | 经典美股基本面与宏观 API 封装，直接提供三张财务报表、季度盈利预期（Earnings）及带标的情感打分的新闻流。 |
+| [run-llama/sec-insights](https://github.com/run-llama/sec-insights) | 2,609 | 686 | TypeScript | MIT | 2025-03-12 | **[ARCHIVED]** LlamaIndex 官方打造的 SEC 10-K/10-Q 财报深度问答与多公司横向对比全栈参考应用，其**财务表格分块 + 多文档对比 + PDF 页码级原文高亮溯源**架构依然是 Financial RAG 必读教科书。 |
+| [bklieger-groq/stockbot-on-groq](https://github.com/bklieger-groq/stockbot-on-groq) | 1,489 | 335 | TypeScript | 自定义 | 2025-12-30 | 基于超低延迟推理的**生成式金融 UI（Generative UI）**参考应用，示范如何在对话流中动态渲染实时财务卡片、估值图与同业对比表。 |
+| [JECSand/yahoofinancials](https://github.com/JECSand/yahoofinancials) | 978 | 215 | Python | MIT | 2024-02-06 | 结构化提取公司利润表、资产负债表、现金流量表与关键基本面比率的轻量封装。 |
+| [rollingSirius/equity-research-skill](https://github.com/rollingSirius/equity-research-skill) | 503 | 60 | Python | MIT | 2026-08-21 | 九章节深度个股股权研究与财报电话会拆解 Skill，适合对照学习专业深度研报的章节逻辑与论据引用结构。 |
+| [virattt/financial-datasets](https://github.com/virattt/financial-datasets) | 442 | 71 | Python | MIT | 2024-05-27 | 专为 LLM 上下文优化的标准化公司财务数据集与接口契约设计。 |
+| [biomklfasery/stock-valuation](https://github.com/biomklfasery/stock-valuation) | 211 | 20 | Python | MIT | 2026-12-22 | 透明可审计的 DCF 现金流折现、每股内在价值与安全边际（Margin of Safety）计算代码参考。 |
+| [zaserbinomk/fundamental-analysis](https://github.com/zaserbinomk/fundamental-analysis) | 203 | 6 | Python | MIT | 2026-12-22 | 自动化股票基本面比率（利润率、ROE、成长性、偿债能力）分析与综合打分轻量工具。 |
+
+---
+
+### 赛道 14：全球宏观/地缘情报、多平台消息舆情监控与市场情绪分析
+
+本赛道聚焦**非结构化外部信息源（全球地缘突发、宏观政策、多平台热榜、财经快讯、社媒讨论）的统一采集、降噪过滤、情感打分与多 Agent 舆情推演**（共 12 个；另可联动查阅前文已收录的 `ProsusAI/finBERT`、`DemonDamon/FinnewsHunter`、`komako-workshop/digital-oracle` 与 `sstklen/trump-code`）。
+
+| 项目 | Star | Fork | 语言 | 协议 | 最近更新 | 定位与核心值得参考点 |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 95,991 | 14,696 | TypeScript | AGPL-3.0 | 2026-12-22 | **现象级开源全球实时情报仪表盘**（带 REST API 与 **MCP Server**）。实时聚合全球地缘政治、宏观事件、冲突与金融市场联动态势，宏观事件驱动与黑天鹅风险监控顶配范本。 |
+| [666ghj/MiroFish](https://github.com/666ghj/MiroFish) | 88,609 | 13,419 | Python | AGPL-3.0 | 2026-10-16 | **通用群体智能推演与预测引擎**。将重大政策/财报/突发事件投放到多 Agent 社会仿真中，推演舆论发酵路径与市场参与者情绪分化，思路远超传统正负情绪分类。 |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 86,633 | 7,712 | Python | MIT | 2026-12-22 | 面向 AI Agent 的跨平台社媒（Reddit、X/Twitter、YouTube 等）近 30 天舆情深度检索 Skill，非常适合跟踪美股散户热度、消费品与科技新品口碑（另类数据）。 |
+| [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | 64,636 | 25,010 | TypeScript | GPL-3.0 | 2026-12-18 | **AI 驱动的多平台热点与舆情趋势雷达**。聚合主流平台热榜、财经资讯、RSS 与联网搜索，结合大模型过滤噪音并原生提供 **MCP** 与多渠道告警推送。 |
+| [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) | 47,755 | 10,337 | TypeScript | AGPL-3.0 | 2026-12-22 | **万物皆可 RSS 的开源信息流路由器**。极多投研团队用它作为统一信息采集总线，标准化订阅央行/监管公告、交易所披露、行业媒体与财报更新。 |
+| [666ghj/BettaFish](https://github.com/666ghj/BettaFish) | 42,906 | 7,651 | Python | 未声明 | 2026-12-05 | **微舆：不依赖任何外部 Agent 框架从零手写的多 Agent 舆情分析系统**。由 Query / Media / Insight / Report 多角色协作实现跨源检索、多模态情绪解构、事件去重与走势预判，源码极其干净。 |
+| [newsnext/newsnow](https://github.com/newsnext/newsnow) | 22,802 | 6,219 | TypeScript | MIT | 2026-11-27 | 高颜值全栈 TypeScript 实时热点与财经新闻聚合阅读器，源站抓取频控、增量缓存与实时流 UI 设计非常清爽。 |
+| [cjhutto/vaderSentiment](https://github.com/cjhutto/vaderSentiment) | 5,111 | 1,057 | Python | MIT | 2026-03-02 | 零 GPU、毫秒级的经典社媒/短文本情感词典打分基线，非常适合作为海量实时新闻流的**第一层低成本粗筛**。 |
+| [AI4Finance-Foundation/FinNLP](https://github.com/AI4Finance-Foundation/FinNLP) | 1,498 | 277 | Python/NB | MIT | 2024-07-01 | 面向互联网级金融新闻、社交媒体与公司公告的数据采集及金融 NLP 预处理框架。 |
+| [minsight-ai-info/AI-Search-Hub](https://github.com/minsight-ai-info/AI-Search-Hub) | 1,338 | 113 | Python | 未声明 | 2026-04-27 | 聚合多平台原生 AI 搜索能力的统一检索 Skill，用于行业舆情、科技趋势与突发新闻交叉验证。 |
+| [stay-leave/weibo-public-opinion-analysis](https://github.com/stay-leave/weibo-public-opinion-analysis) | 1,065 | 136 | Python | 未声明 | 2026-10-24 | 经典中文社媒舆情分析管线（采集 + LDA 主题演化建模 + 情感极性追踪）。 |
+| [WayneDW/Sentiment-Analysis-in-Event-Driven-Stock-Price-Movement-Prediction](https://github.com/WayneDW/Sentiment-Analysis-in-Event-Driven-Stock-Price-Movement-Prediction) | 883 | 294 | Python | MIT | 2024-07-15 | 经典事件驱动新闻情绪研究项目，示范如何将新闻 NLP 情绪映射至个股短期异动事件研究窗口（Event Study）。 |
+
+---
+
+### 赛道 15：衍生品定价、固定收益与数值金融工程
+
+聚焦期权定价、隐含波动率曲面、利率曲线构建、自动微分（AD）与 GPU/Rust 高性能数值模拟（共 8 个）。
 
 | 项目 | Star | Fork | 语言 | 协议 | 最近更新 | 定位与核心值得参考点 |
 | --- | ---: | ---: | --- | --- | --- | --- |
 | [lballabio/QuantLib](https://github.com/lballabio/QuantLib) | 7,948 | 2,439 | C++ | BSD-3-like | 2026-12-21 | **全球量化金融工程与衍生品定价工业标准**。固收利率曲线、期权/奇异衍生品定价、蒙特卡洛与有限差分 PDE，C++ Quant Dev 必学范本。 |
+| [cantaro86/Financial-Models-Numerical-Methods](https://github.com/cantaro86/Financial-Models-Numerical-Methods) | 7,702 | 1,292 | Python/NB | AGPL-3.0 | 2026-10-05 | 极高质量的量化金融数学与数值方法 Notebook 宝库（随机微分方程、Lévy 跳跃过程、模型校准、卡尔曼滤波与蒙特卡洛）。 |
 | [google/tf-quant-finance](https://github.com/google/tf-quant-finance) | 5,610 | 705 | Python | Apache-2.0 | 2026-12-21 | Google 开源高性能 TensorFlow 量化金融库，利用 GPU/TPU 并行加速蒙特卡洛模拟、PDE 求解与自动微分计算 Greeks。 |
 | [FinancePy-Org/FinancePy](https://github.com/FinancePy-Org/FinancePy) | 3,286 | 506 | Python | GPL-3.0 | 2026-12-21 | 纯 Python + Numba 加速的衍生品定价与风险管理库（债券、利率互换、信用、外汇、股票期权），可读性远优于 C++ QuantLib。 |
 | [avhz/RustQuant](https://github.com/avhz/RustQuant) | 1,861 | 221 | Rust | Apache-2.0 | 2026-10-04 | 纯 Rust 量化金融库：随机过程模拟、反向自动微分（AAD）、期权定价、曲线构建与数值优化。 |
@@ -466,7 +527,7 @@ flowchart TD
 
 ---
 
-### 赛道 14：系统化教材代码、经典研究笔记与 Awesome 资源索引
+### 赛道 16：系统化教材代码、经典研究笔记与 Awesome 资源索引
 
 系统建立量化知识框架、持续追踪前沿论文与开源新工具的必收藏宝库（共 16 个）。
 
@@ -475,10 +536,10 @@ flowchart TD
 | [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | 31,630 | 4,630 | Markdown | 未声明 | 2026-12-22 | 全球最全的跨语言（Python/R/C++/Rust/Julia/Java）量化金融库、数据源与交易系统总目录。 |
 | [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) | 22,649 | 5,907 | Python/NB | MIT | 2026-12-21 | **量化机器学习第一必读源码库（第 3 版）**。从另类数据、Alpha 因子、GBDT、NLP、深度学习/RL 到组合风控与实盘，端到端全覆盖。 |
 | [paperswithbacktest/awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) | 16,651 | 2,045 | Python/MD | 未声明 | 2026-12-11 | 系统化交易论文、策略、回测库、经典博客与书籍精选导航目录。 |
-| [huseinzol05/Stock-Prediction-Models](https://github.com/huseinzol05/Stock-Prediction-Models) | 9,533 | 3,042 | Python/NB | Apache-2.0 | 2023-04-16 | **[ARCHIVED]** 汇总数十种 DL/RL 股价预测模型实验（极具反面教材与对比价值：警惕直接拟合价格曲线产生的“滞后平移假象”）。 |
+| [huseinzol05/Stock-Prediction-Models](https://github.com/huseinzol05/Stock-Prediction-Models) | 9,532 | 3,042 | Python/NB | Apache-2.0 | 2023-04-16 | **[ARCHIVED]** 汇总数十种 DL/RL 股价预测模型实验（极具反面教材与对比价值：警惕直接拟合价格曲线产生的“滞后平移假象”）。 |
 | [Rockyzsu/stock](https://github.com/Rockyzsu/stock) | 9,242 | 1,699 | Python | BSD-3-Clause | 2026-04-17 | 《30天掌握量化交易》开源中文实战教程，适合快速熟悉 A 股数据处理与基础策略。 |
-| [firmai/financial-machine-learning](https://github.com/firmai/financial-machine-learning) | 8,870 | 1,413 | Python | 未声明 | 2025-01-03 | 偏产业应用导向的金融机器学习、风控建模与财务数据分析工具集合。 |
-| [georgezouq/awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) | 6,837 | 1,041 | Markdown | CC0-1.0 | 2026-11-12 | 专注金融大模型（FinLLM）、多模态金融 AI 与深度学习交易策略的论文和仓库索引。 |
+| [firmai/financial-machine-learning](https://github.com/firmai/financial-machine-learning) | 8,871 | 1,413 | Python | 未声明 | 2025-01-03 | 偏产业应用导向的金融机器学习、风控建模与财务数据分析工具集合。 |
+| [georgezouq/awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) | 6,837 | 1,040 | Markdown | CC0-1.0 | 2026-11-12 | 专注金融大模型（FinLLM）、多模态金融 AI 与深度学习交易策略的论文和仓库索引。 |
 | [xuchonglang/investing-for-beginners](https://github.com/xuchonglang/investing-for-beginners) | 5,973 | 419 | Markdown | 自定义 | 2026-12-01 | 系统化中文美股、期权与加密货币投资知识框架，帮助理工科工程师快速补齐金融市场常识。 |
 | [thuquant/awesome-quant](https://github.com/thuquant/awesome-quant) | 5,786 | 1,132 | Markdown | MIT | 2026-12-17 | 清华量化协会维护的中国市场 Quant 资源索引（本土数据源、竞赛、券商研报与书籍）。 |
 | [wangzhe3224/awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading) | 5,575 | 874 | HTML/MD | MIT | 2026-12-19 | 覆盖股票、期货、期权、加密的系统化交易工程、低延迟系统与量化研发资源大全。 |
@@ -543,6 +604,15 @@ flowchart TD
 
 ---
 
+### 3.5 基本面文档分析与消息舆情监控架构对比
+
+| 场景维度 | 核心代表工程 | 典型流水线设计 | 关键工程瓶颈与解法 |
+| --- | --- | --- | --- |
+| **年报/研报深度基本面分析（Financial RAG）** | `MinerU` / `Docling` + `edgartools` + `sec-insights` + `anthropics/financial-services` + `FinanceToolkit` | PDF/XBRL 高保真解析 → 表格感知切块 → Dense+BM25 混合检索 → 确定性沙箱算比率/DCF → 页码级溯源草稿 | 绝不让 LLM 口算财务比率或估值；强制表格与原文页码引用校验，杜绝“数字编造”幻觉。 |
+| **实时消息、舆情与地缘宏观情报** | `RSSHub` + `newsnow` + `worldmonitor` / `TrendRadar` + `vaderSentiment` / `FinBERT` + `BettaFish` / `MiroFish` + `FinMem` | 多源采集路由去重 → 词典/轻量 BERT 全量粗筛与 Ticker 映射 → 高影响事件触发多 Agent 深度解构与群体推演 → 分层衰减记忆落库 | 控制 Token 成本靠“三级过滤漏斗”；抗噪音靠 `FinMem` 短期/中期/长期分层衰减记忆；回测必须严守首次发布时间戳对齐。 |
+
+---
+
 ## 四、源码架构精读地图（按设计思想拓宽工程视野）
 
 在资料搜集与广泛阅读阶段，**按“架构设计命题”定向拆读代表性仓库**，比从头通读单一大型单体框架收获大得多：
@@ -555,13 +625,15 @@ flowchart TD
 | **4. 跨数据源标准化与多通道适配** | `openbq-org/OpenBB` · `ccxt/ccxt` · `pmxt-dev/pmxt` · `openctp/openctp` · `bmoscon/cryptofeed` | 如何把几十个字段/协议/限流各异的上游数据源或交易所归一化为统一模型，同时保留原始报错、限流退避与通道特有元数据。 |
 | **5. 科学防过拟合与严谨统计校验** | `skfolio/skfolio` · `edtechre/pybroker` · `bashtage/arch` · `py-why/dowhy` · `QuantConnect/Lean` | Combinatorial Purged CV、Walk-Forward 样本内外滚动、Bootstrap / Hansen SPA 检验、因果安慰剂检验、Point-in-Time 点时防未来函数。 |
 | **6. AI Agent 与确定性量化算力的融合** | `microsoft/RD-Agent` · `HKUDS/Vibe-Trading` · `TauricResearch/TradingAgents` · `JerBouma/FinanceToolkit` · `dgunning/edgartools` | 如何用 MCP 把确定性金融计算/财报解析暴露给 LLM；如何用 Evidence-State Binding 绑定数据快照；如何让 LLM 生成确定性代码交由回测引擎验收而非直接裸下单。 |
+| **7. 基本面深度投研与财报 Financial RAG** | `anthropics/financial-services` · `opendatalab/MinerU` · `docling-project/docling` · `run-llama/sec-insights` · `dgunning/edgartools` | 复杂跨页财务表格高保真转结构化、表格感知混合检索、页码级原文溯源、以及“模型起草 + 确定性估值 + 人工签核”的投研工作流设计。 |
+| **8. 消息舆情三级漏斗与分层记忆架构** | `koala73/worldmonitor` · `666ghj/BettaFish` · `sansan0/TrendRadar` · `DIYgod/RSSHub` · `pipiku915/FinMem-LLM-StockTrading` | 零外部框架手写多 Agent 协作（`BettaFish`）、跨平台热点/公告聚合路由、词典/FinBERT/多 Agent 三级降噪漏斗，以及短期快讯与长期基本面分层衰减记忆。 |
 
 ---
 
 ## 五、选型避坑指南与工程红线
 
-1. **警惕「化石级高 Star 项目」**：`backtrader`（24.0k）、`zipline`（20.3k）、`gekko`（10.2k，已归档）、`zenbot`（8.2k，已归档）、`pyfolio`（6.5k）、`alphalens`（4.5k）、`ib_insync`（3.3k，已归档）、`Polymarket/py-clob-client`（1.2k，已归档）均已停更或归档。新工程优先采用其活跃继任者（`ib_async`、`quantstats`、`skfolio`、`vectorbt`、`NautilusTrader`、`zipline-reloaded`）。
-2. **警惕开源协议传染性**：`FinceptTerminal`、`OpenStock`、`Ghostfolio`、`Wealthfolio`、`Rotki`、`backtesting.py`、`nofx`、`QuantMind`、`TDengine`、`cinar/indicator` 采用 **AGPL-3.0**（即使仅自托管提供 Web 服务，修改后也须开源）；`freqtrade`、`go-stock`、`lumibot`、`cvxportfolio`、`FinancePy` 为 **GPL-3.0**；`vectorbt`、`OpenBB`、`ArcticDB`、`StockSharp` 使用自定义或商业双协议。构建闭源或商业产品时优先采用 **MIT / Apache-2.0 / BSD** 技术栈。
+1. **警惕「化石级高 Star 项目」**：`backtrader`（24.0k）、`zipline`（20.3k）、`gekko`（10.2k，已归档）、`zenbot`（8.2k，已归档）、`pyfolio`（6.5k）、`alphalens`（4.5k）、`ib_insync`（3.3k，已归档）、`run-llama/sec-insights`（2.6k，已归档）、`Polymarket/py-clob-client`（1.2k，已归档）均已停更或归档。新工程优先采用其活跃继任者（`ib_async`、`quantstats`、`skfolio`、`vectorbt`、`NautilusTrader`、`zipline-reloaded`、`Docling`/`MinerU`）。
+2. **警惕开源协议传染性**：`worldmonitor`、`MiroFish`、`RSSHub`、`FinceptTerminal`、`OpenStock`、`Ghostfolio`、`Wealthfolio`、`Rotki`、`backtesting.py`、`nofx`、`QuantMind`、`TDengine`、`cinar/indicator`、`Financial-Models-Numerical-Methods` 采用 **AGPL-3.0**（即使仅自托管提供 Web 服务，修改后也须开源）；`TrendRadar`、`freqtrade`、`go-stock`、`lumibot`、`cvxportfolio`、`FinancePy` 为 **GPL-3.0**；`vectorbt`、`OpenBB`、`ArcticDB`、`StockSharp`、`MinerU` 使用自定义或商业双协议。构建闭源或商业产品时优先采用 **MIT / Apache-2.0 / BSD** 技术栈（如 `Docling`、`Marker`、`anthropics/financial-services`、`DuckDB`、`Polars`、`Qlib`、`RD-Agent`、`skfolio`、`QuantStats`）。
 3. **警惕「AI 炒股多 Agent」的实盘幻觉**：LLM 存在采样随机性（难复现）、训练语料时间泄露（在历史回测中“早已背过历史牛熊和财报”）以及缺乏幂等订单风控状态机三大局限。**正确分工是：LLM 负责研报/新闻消化、策略假设提出与代码生成；确定性程序负责数据校验、回测、组合优化、风控与执行。**
 4. **警惕加密/链上/预测市场机器人的供应链安全风险**：社区已多次曝光伪装成高收益套利机器人的恶意仓库，通过混淆脚本或隐藏依赖窃取钱包私钥与 API Key。任何涉及真实资金的项目务必**逐行审计依赖与网络出站**，先在隔离环境与模拟盘充分验证。
 5. **死守回测五大金融工程红线**：
@@ -570,6 +642,7 @@ flowchart TD
    - **复权口径混淆（Price-only vs Total-return）**：债券 ETF、高股息标的缺分红再投资复权会系统性低估年化收益 3%–6%。
    - **交易成本与流动性缺失**：忽略手续费、滑点、涨跌停、停牌与市场冲击的高频换手策略回测全是空中楼阁。
    - **多重检验过拟合**：反复调参必出“圣杯”，必须强制引入 Walk-Forward、Purged CV、SPA/Deflated Sharpe 等统计检验。
+6. **警惕消息舆情与基本面文本的「发布时间戳错位」与半衰期陷阱**：抓取新闻、公告或社媒帖子时，切忌用“入库时间”或“页面修改时间”代替首次公开时间（Publication Timestamp），否则会在事件驱动回测中引入致命的未来信息泄露；同时需实测不同消息源的信息半衰期（快讯通常仅数分钟~数小时，财报电话会与深度研报则可持续数日~数周）。
 
 ---
 
@@ -589,20 +662,26 @@ flowchart TD
 - **低延迟与账本进阶**：`LMAX-Exchange/disruptor` · `aeron` · `Chronicle-Queue` · `exchange-core` · `tigerbeetle` · `quickfix`
 - **数据与实盘通道**：`QuestDB` / `ClickHouse` / `ArcticDB` + `ib_async` / `alpaca-py` / `ccxt` / `openctp` / `tqsdk-python`；高频做市精读 `hftbacktest` 与 `hummingbot`
 
-### 路线 C：基本面投研、宏观计量与金融工程进阶
+### 路线 C：基本面深度投研、财报解析与消息舆情情报系统
 
-- **基本面 & 财报研究**：`FinanceToolkit` + `edgartools` + `fredapi`（ALFRED）+ `virattt/dexter` / `FinRobot`
-- **因子、计量与金工研报**：`machine-learning-for-trading`（第 3 版）+ `QuantsPlaybook` + `statsmodels` + `arch` + `dowhy` + `51bodila/quant-trading-math`
-- **衍生品与固收**：`FinancePy`（易读入门）→ `QuantLib` / `RustQuant` / `rateslib` / `tf-quant-finance` / `gs-quant`
+- **财报解析与股权研究**：`opendatalab/MinerU` / `docling-project/docling`（复杂年报/研报 PDF 表格解析）+ `dgunning/edgartools` + `JerBouma/FinanceToolkit` + `anthropics/financial-services`（`/dcf` `/comps` `/earnings` 标准投研流）+ `run-llama/sec-insights`（页码级溯源 RAG）
+- **消息舆情与全球宏观监控**：`DIYgod/RSSHub` + `newsnext/newsnow` + `koala73/worldmonitor` / `sansan0/TrendRadar` / `mvanhorn/last30days-skill`（多源情报采集）→ `cjhutto/vaderSentiment` + `ProsusAI/finBERT`（低成本粗筛与标的映射）→ `666ghj/BettaFish` / `666ghj/MiroFish`（多 Agent 舆情解构与推演）+ `FinMem`（分层衰减记忆）
+
+### 路线 D：宏观计量、金工研报复现与金融工程进阶
+
+- **宏观与计量研究**：`QuantEcon.py` + `fredapi`（ALFRED）+ `wbgapi` + `sdmx` + `statsmodels` + `arch` + `dowhy`
+- **因子与金工研报**：`machine-learning-for-trading`（第 3 版）+ `QuantsPlaybook` + `51bodila/quant-trading-math` + `The-FinAI/PIXIU`
+- **衍生品与固收**：`FinancePy` / `Financial-Models-Numerical-Methods`（易读入门）→ `QuantLib` / `RustQuant` / `rateslib` / `tf-quant-finance` / `gs-quant`
 
 ---
 
 ## 七、总结
 
-综合 2026 年底 GitHub 全部 **14 大赛道、244 个代表性开源项目**的横向梳理，可以沉淀为 **五条最具长期价值的工程洞察**：
+综合 2026 年底 GitHub 全部 **16 大赛道、276 个代表性开源项目**的横向梳理，可以沉淀为 **六条最具长期价值的工程洞察**：
 
-1. **关注度与工程护城河呈“双峰并立”**：AI 金融多 Agent 与基础大模型（`TradingAgents`、`daily_stock_analysis`、`ai-hedge-fund`、`Kronos`、`Vibe-Trading`、`AI-Trader`）正在快速重塑投研交互体验，但真正守住策略研究下限与实盘安全上限的，仍然是 `Qlib`、`NautilusTrader`、`Lean`、`vnpy`、`Freqtrade`、`vectorbt`、`DuckDB/Polars/ClickHouse/ArcticDB`、`skfolio`、`QuantStats` 与 `TigerBeetle/Disruptor` 这些确定性工程底座。
+1. **关注度与工程护城河呈“双峰并立”**：AI 金融多 Agent、全球情报与基础大模型（`TradingAgents`、`worldmonitor`、`MiroFish`、`daily_stock_analysis`、`ai-hedge-fund`、`Kronos`、`BettaFish`、`anthropics/financial-services`、`Vibe-Trading`）正在彻底重塑投研交互与信息处理效率，但真正守住策略研究下限与实盘安全上限的，仍然是 `Qlib`、`NautilusTrader`、`Lean`、`vnpy`、`Freqtrade`、`vectorbt`、`DuckDB/Polars/ClickHouse/ArcticDB`、`skfolio`、`QuantStats` 与 `TigerBeetle/Disruptor` 这些确定性工程底座。
 2. **跨界阅读「账本、低延迟引擎、统计计量」最容易打开架构格局**：跳出单一“写策略脚本”视角，去读 `TigerBeetle`/`Beancount` 的复式账本不变式、`Artemis`/`tqsdk` 的极简事件流抽象、`Disruptor`/`Chronicle` 的确定性事件溯源、以及 `skfolio`/`arch`/`DoWhy` 的防过拟合统计检验，往往比多看十个雷同的 K 线回测脚本更有启发。
 3. **「控制面与计算面解耦 + Python 只当算力」已成跨语言黄金范式**：无论是 `NautilusTrader`（Rust 内核）、`FinceptTerminal`（C++ 桌面）、`QuantDinger`（分布式微服务），还是通过 MCP/HTTP 把无状态 Python 算力暴露给上层 Web/Agent 宿主，都在刻意把**调度、状态、权限、账本、风控**与**纯数学/策略计算**彻底隔离。
-4. **AI 赋能的最高杠杆点在「信息压缩」与「确定性代码闭环」**：用多 Agent + `edgartools`/`FinanceToolkit` 加速非结构化信息结构化，用 `RD-Agent`/`AlphaGPT` 范式产出可版本化、可审计、可由确定性回测引擎验收的策略/因子代码制品，才能真正把大模型能力转化为可持续复利的投研生产力。
-5. **用模块化组合代替追寻“银弹全能框架”**：没有任何单个仓库能同时做到极致研究速度、极强防过拟合校验、零误差实盘风控与完美可视化；沿着「数据源 → 列式存储 → 计量/因子/AI → 向量化筛选 & Purged CV → 账本与 Tearsheet → 事件驱动实盘」按需组合最佳实践，才是开源量化时代的最优解。
+4. **基本面 AI 投研的胜负手在「文档表格解析 + 确定性估值 + 原文溯源」**：`MinerU`/`Docling` 解决年报 PDF 表格保真，`FinanceToolkit`/`edgartools` 接管确定性财务与 DCF 运算，`sec-insights` 与 `anthropics/financial-services` 守住引用溯源与人工签核红线，缺一不可。
+5. **消息舆情系统必须用「三级漏斗 + 分层记忆」对抗噪声与成本**：上游用 `RSSHub`/`worldmonitor`/`TrendRadar` 聚合去重，中游用 `vaderSentiment`/`FinBERT` 低成本过滤并做标的映射，下游仅对关键事件触发 `BettaFish`/`MiroFish` 级多 Agent 深度分析，并用 `FinMem` 式的衰减记忆避免短期快讯冲垮中长期基本面逻辑。
+6. **用模块化组合代替追寻“银弹全能框架”**：没有任何单个仓库能同时做到极致研究速度、精准财报解析、低噪舆情捕捉、零误差实盘风控与完美可视化；沿着「行情+情报采集 → 列式存储+PDF 解析 → 计量/因子/基本面/舆情 → 向量化筛选 & Purged CV → 账本与 Tearsheet → 事件驱动实盘」按需组合最佳实践，才是开源量化时代的最优解。
